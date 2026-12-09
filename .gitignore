@@ -1,0 +1,19 @@
+# Downloaded / licensed input data
+data/*
+!data/README.md
+*.xlsx
+*.soft.gz
+*.txt.gz
+*.annot.gz
+
+# Generated outputs (re-created by the notebooks)
+figures/
+tables/
+binding_figures/
+binding_tables/
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
