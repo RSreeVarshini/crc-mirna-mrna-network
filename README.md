@@ -2,7 +2,7 @@
 
 Code for the manuscript:
 
-> Sree Varshini R, Kavitha Thirumurugan. *Integrative analysis of an experimentally validated microRNA–mRNA regulatory network links inflammatory signaling to colorectal cancer.*
+> Sree Varshini R, Kavitha Thirumurugan. 
 
 School of Bio Sciences and Technology, Vellore Institute of Technology, Vellore, India.
 
