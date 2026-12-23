@@ -1,10 +1,11 @@
-# Validated miRNA–mRNA regulatory network linking inflammatory signalling to colorectal cancer
+# Network-guided machine learning on validated miRNA–mRNA interactions identifies candidate biomarkers in colorectal cancer
 
 Code for the manuscript:
 
-> Sree Varshini R, Kavitha Thirumurugan. 
+> Sree Varshini R, Bhashkar Datta Chaudhuri, Adrija Bhattacharya, Kavitha Thirumurugan.
+> *Network-guided machine learning on validated miRNA–mRNA interactions identifies candidate biomarkers in colorectal cancer.*
 
-School of Bio Sciences and Technology, Vellore Institute of Technology, Vellore, India.
+School of Bio Sciences and Technology, and School of Computer Science and Engineering, Vellore Institute of Technology, Vellore 632 014, Tamil Nadu, India.
 
 ## What the code does
 
