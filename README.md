@@ -1,9 +1,11 @@
-# Network-guided machine learning on validated miRNA–mRNA interactions identifies candidate biomarkers in colorectal cancer
+# Interpretable machine learning and experimentally validated miRNA–mRNA networks 
+for biomarker discovery in colorectal cancer 
 
 Code for the manuscript:
 
 > Sree Varshini R, Bhashkar Datta Chaudhuri, Adrija Bhattacharya, Kavitha Thirumurugan.
-> *Network-guided machine learning on validated miRNA–mRNA interactions identifies candidate biomarkers in colorectal cancer.*
+> *Interpretable machine learning and experimentally validated miRNA–mRNA networks 
+for biomarker discovery in colorectal cancer.*
 
 School of Bio Sciences and Technology, and School of Computer Science and Engineering, Vellore Institute of Technology, Vellore 632 014, Tamil Nadu, India.
 
